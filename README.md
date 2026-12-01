@@ -6,7 +6,7 @@ This set of scripts and templates provides a simple workflow for converting LaTe
 
 If you need to sync content from LaTeX with ebook, this project gives you a
 template to start with. The content is developed in LaTeX, converted into
-Markdown, and next into ePub format. This enables you to produce high-quality 
+Markdown, and next into ePub format. This enables you to produce a high-quality 
 PDF version and eBook version a the same time, and to control the structure
 of the resulting ebook.
 
@@ -20,13 +20,13 @@ of the resulting ebook.
   fancy bibliographies.
 * [Bash](https://www.gnu.org/software/bash/) for running the scripts.
 
-The scripts were testes and used under:
+The scripts were tested and used under:
 * Ubuntu 18.04, with Pandoc 2.5 and Perl 5.
 * Ubuntu 20.04, with Pandoc 2.11 and Perl 5.30.
 
 ## Usage
 
-Converions from LaTeX into eBook requires running
+Conversions from LaTeX into eBook requires running
 
 ```./latex2epub.sh metadata``` 
 
